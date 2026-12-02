@@ -1,0 +1,54 @@
+@use "../utils/utils" as utils;
+
+body {
+  font-family: utils.$font-sans;
+  font-size: utils.$fs-body;
+  color: utils.$color-text;
+  background-color: utils.$color-bg;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: utils.$font-display;
+  line-height: 1.15;
+  font-weight: 700;
+  color: utils.$color-text;
+}
+
+h1 {
+  font-size: clamp(1.875rem, 1.2rem + 2.5vw, 3rem);
+}
+
+h2 {
+  font-size: clamp(1.625rem, 1.2rem + 1.5vw, 2.25rem);
+}
+
+h3 {
+  font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+}
+
+p {
+  color: utils.$color-text-muted;
+  max-width: 60ch;
+}
+
+a:not([class*="button"]):not([class*="header__"]):not(.skip-link):not(.footer__link) {
+  color: utils.$color-primary;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.2em;
+}
+
+a:not([class*="button"]):not([class*="header__"]):not(.skip-link):not(.footer__link):hover,
+a:not([class*="button"]):not([class*="header__"]):not(.skip-link):not(.footer__link):focus-visible {
+  color: utils.$color-primary-hover;
+}
+
+:focus-visible {
+  @include utils.focus-ring;
+}
+
+.sr-only {
+  @include utils.visually-hidden;
+}

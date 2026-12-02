@@ -1,0 +1,22 @@
+@use "../utils/utils" as utils;
+
+.skip-link {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 1000;
+  padding: 0.75rem 1.25rem;
+  background-color: utils.$color-primary;
+  color: utils.$color-on-dark;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: utils.$radius;
+  transform: translateY(-200%);
+  transition: transform utils.$transition;
+
+  &:focus,
+  &:focus-visible {
+    transform: translateY(0);
+    outline-color: utils.$color-dark;
+  }
+}

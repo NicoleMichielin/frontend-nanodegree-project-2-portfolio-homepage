@@ -1,0 +1,49 @@
+@use "../utils/utils" as utils;
+
+.footer {
+  padding: 2.5rem 1rem;
+  background-color: utils.$color-dark;
+  color: utils.$color-on-dark;
+
+  &__inner {
+    @include utils.container;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    text-align: center;
+  }
+
+  &__copy {
+    color: utils.$color-on-dark;
+    font-size: utils.$fs-small;
+    max-width: none;
+  }
+
+  &__nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem 1rem;
+  }
+
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.35rem 0.5rem;
+    color: utils.$emerald-reflection;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+
+    &:hover,
+    &:focus-visible {
+      color: utils.$lilac;
+    }
+
+    &:focus-visible {
+      outline-color: utils.$lilac;
+    }
+  }
+}

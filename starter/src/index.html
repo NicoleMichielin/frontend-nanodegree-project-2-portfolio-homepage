@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Nicole Michielin's web development portfolio — accessible, responsive front-end projects.">
+  <title>Nicole Michielin's Web Development Portfolio</title>
+  <link rel="stylesheet" href="../dist/main.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Kaisei+Decol:wght@400;500;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body id="body">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a class="header__logo" href="#body">Nicole Michielin</a>
+
+      <button class="header__toggle" type="button" id="nav-toggle" aria-controls="primary-nav" aria-expanded="false"
+        aria-label="Open navigation menu">
+        <span class="header__toggle-icon" aria-hidden="true"></span>
+      </button>
+
+      <nav class="header__nav" id="primary-nav" aria-label="Primary">
+        <ul class="header__list">
+          <li><a class="header__link" href="#latest-projects">Projects</a></li>
+          <li><a class="header__link" href="#skills">Skills</a></li>
+          <li><a class="header__link" href="#resume">Resume</a></li>
+          <li><a class="header__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section id="bio" class="bio" aria-labelledby="bio-heading">
+      <div class="bio__inner">
+        <div class="bio__photo-wrap">
+          <img class="bio__photo" src="img/nicole.webp" width="760" height="950"
+            alt="Portrait of Nicole Michielin, UX/UI designer and front-end developer">
+        </div>
+
+        <div class="bio__content">
+          <h1 id="bio-heading" class="bio__title">Nicole Michielin's Web Development Portfolio</h1>
+          <p class="bio__text">
+            Front-end developer focused on accessible, responsive interfaces.
+            I build clean layouts with semantic HTML, modern CSS, and careful
+            attention to usability across devices and assistive technologies.
+          </p>
+          <div class="bio__actions">
+            <a class="button button--primary" href="#latest-projects">View Projects</a>
+            <a class="button button--secondary" href="#contact">Contact Me</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="latest-projects" class="latest-projects" aria-labelledby="projects-heading">
+      <div class="latest-projects__inner">
+        <h2 id="projects-heading" class="latest-projects__title">Latest Projects</h2>
+
+        <ul class="latest-projects__grid">
+          <li>
+            <article class="project-card" tabindex="0">
+              <img class="project-card__image" src="img/background.jpg" width="1920" height="768"
+                alt="Rocky coastline seen from the water, half above and half below the surface">
+              <div class="project-card__body">
+                <h3 class="project-card__title">Accessible Landing Page</h3>
+                <p class="project-card__text">
+                  A responsive marketing page built with semantic landmarks,
+                  clear focus states, and WCAG AA contrast.
+                </p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="project-card" tabindex="0">
+              <img class="project-card__image" src="img/background.jpg" width="1920" height="768"
+                alt="Rocky coastline seen from the water, half above and half below the surface">
+              <div class="project-card__body">
+                <h3 class="project-card__title">Task Tracker App</h3>
+                <p class="project-card__text">
+                  A lightweight productivity UI with keyboard-friendly
+                  controls and equal-height cards across breakpoints.
+                </p>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="project-card" tabindex="0">
+              <img class="project-card__image" src="img/background.jpg" width="1920" height="768"
+                alt="Rocky coastline seen from the water, half above and half below the surface">
+              <div class="project-card__body">
+                <h3 class="project-card__title">Design System Starter</h3>
+                <p class="project-card__text">
+                  A modular SCSS toolkit with BEM components, tokens, and
+                  reusable mixins for rapid front-end prototyping.
+                </p>
+              </div>
+            </article>
+          </li>
+        </ul>
+
+        <a class="button button--primary button--block latest-projects__cta" href="#latest-projects">
+          View All Projects
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="footer__inner">
+      <p class="footer__copy">&copy; Nicole Michielin 2026</p>
+
+      <p class="footer__copy" id="skills">
+        <strong>Skills:</strong> HTML, SCSS, Responsive Layout, Accessibility (WCAG AA)
+      </p>
+
+      <p class="footer__copy" id="resume">
+        <strong>Resume:</strong>
+        <a class="footer__link" href="#bio">Portfolio overview (placeholder)</a>
+      </p>
+
+      <nav class="footer__nav" aria-label="Footer">
+        <a class="footer__link" href="mailto:hello@michielinnicole.com">hello@michielinnicole.com</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+
+</html>

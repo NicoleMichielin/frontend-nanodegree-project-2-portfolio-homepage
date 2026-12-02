@@ -1,0 +1,57 @@
+@use "../utils/utils" as utils;
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 48px;
+  min-width: 48px;
+  padding: 0.75rem 1.5rem;
+  border: 2px solid transparent;
+  border-radius: utils.$radius-pill;
+  font-family: utils.$font-sans;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+  transition:
+    background-color utils.$transition,
+    color utils.$transition,
+    border-color utils.$transition,
+    transform utils.$transition;
+
+  &:active {
+    transform: translateY(1px);
+  }
+
+  &--primary {
+    background-color: utils.$color-primary;
+    color: utils.$color-on-dark;
+
+    &:hover,
+    &:focus-visible {
+      background-color: utils.$color-primary-hover;
+      color: utils.$color-on-dark;
+    }
+  }
+
+  &--secondary {
+    background-color: transparent;
+    border-color: utils.$color-primary;
+    color: utils.$color-primary;
+
+    &:hover,
+    &:focus-visible {
+      background-color: utils.$color-primary-soft;
+      border-color: utils.$color-primary-hover;
+      color: utils.$color-primary-hover;
+    }
+  }
+
+  &--block {
+    width: 100%;
+    max-width: 20rem;
+  }
+}

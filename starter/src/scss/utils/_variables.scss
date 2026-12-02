@@ -1,0 +1,45 @@
+// Palette inspired by michielinnicole.com — emerald and lilac
+
+$paper: #fbf4ed;
+$paper-2: #f3e5da;
+$ink: #002119;
+$ink-muted: #314841;
+$emerald-night: #001b17;
+$emerald-mid: #023c32;
+$emerald-reflection: #a3e9cd;
+$lilac: #e4adf1;
+$lilac-deep: #8323a5;
+$lilac-deep-hover: #640981;
+$lilac-veil: #f5e5f8;
+
+// Semantic aliases
+$color-bg: $paper;
+$color-bg-alt: $paper-2;
+$color-text: $ink;
+$color-text-muted: $ink-muted;
+$color-primary: $lilac-deep;
+$color-primary-hover: $lilac-deep-hover;
+$color-primary-soft: $lilac-veil;
+$color-dark: $emerald-night;
+$color-on-dark: $paper;
+$color-border: rgba($ink, 0.16);
+$color-focus: $lilac-deep;
+
+// Typography
+$font-sans: "Atkinson Hyperlegible", "Segoe UI", Arial, sans-serif;
+$font-display: "Kaisei Decol", Georgia, "Times New Roman", serif;
+
+$fs-body: 1.125rem;
+$fs-small: 0.9375rem;
+$lh-body: 1.6;
+
+// Layout
+$header-height: 4.5rem;
+$header-height-scrolled: 3.25rem;
+$max-width: 72rem;
+$radius: 0.75rem;
+$radius-pill: 999px;
+$transition: 0.25s ease;
+
+// Breakpoints
+$bp-tablet: 48rem;

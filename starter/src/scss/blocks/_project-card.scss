@@ -1,0 +1,47 @@
+@use "../utils/utils" as utils;
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: utils.$color-bg-alt;
+  border: 1px solid utils.$color-border;
+  border-radius: utils.$radius;
+  overflow: hidden;
+  transition:
+    transform utils.$transition,
+    box-shadow utils.$transition,
+    border-color utils.$transition;
+
+  &:hover,
+  &:focus-within {
+    transform: translateY(-4px);
+    border-color: utils.$color-primary;
+    box-shadow: 0 20px 40px -28px rgba(utils.$ink, 0.45);
+  }
+
+  &__image {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    background-color: utils.$emerald-mid;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 0.75rem;
+    padding: 1.35rem 1.35rem 1.5rem;
+  }
+
+  &__title {
+    font-family: utils.$font-display;
+    font-size: 1.25rem;
+  }
+
+  &__text {
+    flex: 1;
+    font-size: utils.$fs-small;
+  }
+}

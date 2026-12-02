@@ -1,0 +1,91 @@
+@use "../utils/utils" as utils;
+
+.bio {
+  --bio-card-padding: 1.75rem;
+
+  position: relative;
+  padding: calc(utils.$header-height + 2.5rem) 0 4rem;
+  background-color: utils.$color-bg-alt;
+  background-image:
+    linear-gradient(
+      120deg,
+      rgba(utils.$paper-2, 0.92) 0%,
+      rgba(utils.$paper, 0.82) 45%,
+      rgba(utils.$lilac-veil, 0.75) 100%
+    ),
+    url("../src/img/background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  &__inner {
+    @include utils.container;
+    display: grid;
+    gap: 2rem;
+    align-items: center;
+
+    @include utils.respond-up(utils.$bp-tablet) {
+      --bio-card-padding: 2.25rem;
+      grid-template-columns: minmax(14rem, 18rem) 1fr;
+      gap: 3rem;
+      align-items: stretch;
+    }
+  }
+
+  &__photo-wrap {
+    justify-self: center;
+    width: min(100%, 18rem);
+
+    @include utils.respond-up(utils.$bp-tablet) {
+      position: relative;
+      justify-self: stretch;
+      width: 100%;
+      height: 100%;
+      padding-block: var(--bio-card-padding);
+    }
+  }
+
+  &__photo {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: utils.$radius;
+    border: 3px solid utils.$color-bg;
+    box-shadow: 0 20px 40px -24px rgba(utils.$ink, 0.5);
+
+    @include utils.respond-up(utils.$bp-tablet) {
+      position: absolute;
+      inset-inline: 0;
+      top: var(--bio-card-padding);
+      height: calc(100% - (var(--bio-card-padding) * 2));
+    }
+  }
+
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    padding: var(--bio-card-padding);
+    background-color: rgba(utils.$paper, 0.92);
+    border: 1px solid utils.$color-border;
+    border-radius: utils.$radius;
+    box-shadow: 0 16px 40px -28px rgba(utils.$ink, 0.4);
+  }
+
+  &__title {
+    max-width: 18ch;
+  }
+
+  &__text {
+    font-size: clamp(1.0625rem, 1rem + 0.3vw, 1.1875rem);
+  }
+
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 0.5rem;
+  }
+}
